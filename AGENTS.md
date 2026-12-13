@@ -10,11 +10,16 @@ its services are described on its own website.
   part that changes routinely.
 - Everything else is stable. Change it only when Romain asks.
 
-## Reviewing "Now"
+## Quarterly review
 
-A review is started by a person, typically after a release or an article,
-or alongside a monthly journal overview. It is never scheduled or
-automatic.
+Review this repository once a quarter, alongside the journal's quarterly
+overview: in early January, April, July and October. A release that makes
+"Now" wrong is a reason to review sooner. A person starts the review, and
+nothing is published automatically.
+
+The review updates "Now". For the stable sections, the pinned
+repositories and the profile's bio, it only suggests changes, in the pull
+request's description.
 
 1. Read public sources only: the
    [journal](https://github.com/tadascience/journal), releases, articles
