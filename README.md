@@ -19,7 +19,7 @@ I write software for R, usually where it meets something else: C++, Arrow, Jupyt
 - **[dplyr](https://dplyr.tidyverse.org)**: co-author, and one of its main developers from 2013 to 2022.
 - **[Apache Arrow](https://arrow.apache.org/docs/r/)**: co-author of the R package, and Arrow committer.
 - **[cpp11](https://github.com/r-lib/cpp11)** and, longer ago, **[Rcpp](https://github.com/RcppCore/Rcpp)**: co-author.
-- **[RStudio](https://github.com/rstudio/rstudio)**: worked on the IDE in 2022 and 2023, notably code completion and the data import preview.
+- **[RStudio](https://github.com/rstudio/rstudio)**: worked on the IDE in 2022 and 2023, notably clickable hyperlinks in the console, colours in the console and the editor, and code completion.
 - **[ark](https://github.com/posit-dev/ark)**: early work on the R kernel behind [Positron](https://github.com/posit-dev/positron), especially its environment pane. It was my first exposure to Jupyter kernels, and it led to xeus-r.
 
 And some less serious ones, such as [valentine](https://valentine.tada.science), which writes poems about R packages.
